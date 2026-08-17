@@ -1,0 +1,27 @@
+.search-container{
+    border: 1px solid transparent;
+    width: 500px;
+}
+
+.search-container input{
+    padding: 20px 25px;
+    letter-spacing: .8px;
+    border-radius: 30px;
+    width: 100%;
+    background: none;
+    border: 1px solid transparent;
+    font-size: 15px;
+    color: #fff;
+
+    background: #2f2d2d28;
+    backdrop-filter: blur(20px);
+
+}
+
+.search-container input:focus{
+    outline: none;
+}
+
+.search-container input::placeholder{
+    color: #ddd8d8;
+}

@@ -1,0 +1,165 @@
+.quickLink-container{
+    border: 1px solid transparent;
+    margin-top: 10px;
+}
+
+.quick-link{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 5px 10px;
+}
+
+.link-item{
+    border: 1px solid transparent;
+    padding: 5px;
+    text-decoration: none;
+    transition: .2s ease-in;
+    cursor: pointer;
+}
+
+.link-item:hover{
+    transform: translateY(-5px);
+
+}
+
+.link-icon{
+    border: 1px solid transparent;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background: #2a292928;
+    backdrop-filter: blur(20px);
+
+    position: relative;
+}
+
+.link-item .link-icon:hover{
+    background: #4e4c4c9f;
+    backdrop-filter: blur(10px);
+}
+
+.link-icon .delete-btn{
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 20px;
+    height: 20px;
+    background: rgb(216, 30, 30);
+    color: #fff;
+    font-size: 13px;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: .2s ease-in;
+}
+
+.link-icon:hover .delete-btn{
+    opacity: 1;
+}
+
+.link-icon img{
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+}
+
+.link-text{
+    text-align: center;
+}
+
+.link-text p{
+    color: #fff;
+    font-size: 15px;
+}
+
+.link-icon .plus-btn{
+    color: #fff;
+    font-size: 30px;
+    width: 32px;
+}
+
+.quick-link button{
+    background: none;
+}
+
+
+
+
+
+/* Quick Link Form */
+.link-form{
+  border: 2px solid transparent;
+  background: #42414187;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-direction: column;
+  width: 100%;
+  padding: 1.8rem 1rem 1rem;
+  border-radius: 20px;
+  max-width: 200px;
+  position: relative;
+
+  position: absolute;
+  top: 80px;
+  right: -5px;
+}
+
+.delete-btn2{
+  color: #fff;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  background: rgb(216, 30, 30);
+  color: #fff;
+  font-size: 13px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.link-form input{
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: none;
+  color: #fff;
+}
+
+.link-form input:focus{
+  outline: none;
+}
+
+.link-form input::placeholder{
+  color: #ccc;
+}
+
+.link-form .save-btn{
+    padding: 8px 0;
+    width: 100%;
+    border: 1px solid blue;
+    border-radius: 5px;
+    background: rgb(0, 51, 255);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.link-form .save-btn:hover{
+    background: blue;
+}

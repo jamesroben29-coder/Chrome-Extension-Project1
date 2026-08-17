@@ -1,0 +1,23 @@
+.weather-container{
+    border: 1px solid #d3d3d328;
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    width: 200px;
+    justify-content: center;
+    gap: 10px;
+    background: #d3d3d328;
+    backdrop-filter: blur(20px);
+    padding: 10px 0;
+    border-radius: 10px;
+
+}
+
+.weather-container p{
+    font-size: 15px;
+}
+
+.weather-container h4{
+    font-weight: 500;
+}
